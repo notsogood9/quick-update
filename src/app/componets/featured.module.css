@@ -1,0 +1,37 @@
+.stage {
+  position: relative;
+  display: grid;
+  flex: 1;
+  perspective: 1100px;
+}
+
+.faces {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 520ms ease-in-out;
+}
+
+.stage[data-open="true"] .faces { transform: rotateY(180deg); }
+
+.front, .back {
+  position: relative;
+  grid-area: 1 / 1;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  backface-visibility: hidden;
+}
+
+.front { background: white; }
+.back {
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
+  color: #16332b;
+  background: linear-gradient(145deg, #ecfdf5, #f8fafc);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faces { transition: none; }
+}

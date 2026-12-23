@@ -1,0 +1,22 @@
+[
+  {
+    "source": "/services/service1",
+    "destination": "/services/remanufactured-cartridge",
+    "permanent": true
+  },
+  {
+    "source": "/services/service2",
+    "destination": "/services/refurbished-products",
+    "permanent": true
+  },
+  {
+    "source": "/services/service3",
+    "destination": "/services/printer-it-equipment",
+    "permanent": true
+  },
+  {
+    "source": "/services/service4",
+    "destination": "/services/printer-amc",
+    "permanent": true
+  }
+]

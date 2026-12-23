@@ -1,0 +1,9 @@
+.article aside h2,
+.article nav h2,
+.listing article h2 {
+  font-size: var(--card-heading-size);
+}
+
+.article section h2 {
+  margin-bottom: 0.5rem;
+}
